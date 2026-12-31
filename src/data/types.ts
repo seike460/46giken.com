@@ -47,11 +47,18 @@ export interface Talk {
 export interface Project {
 	name: string;
 	oneLiner: string;
-	role: string;
-	stack: string[];
+	language: string;
+	/** 安定版でない場合だけ指定する */
+	status?: string;
 	href: string;
-	proofType: string;
-	featured?: boolean;
+}
+
+export interface Publication {
+	kind: "執筆" | "インタビュー" | "登壇書き起こし" | "ポッドキャスト" | "動画";
+	title: string;
+	publisher: string;
+	date: string;
+	href: string;
 }
 
 export interface TimelineEntry {

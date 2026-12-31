@@ -3,6 +3,7 @@ import Footer from "../../components/Footer.astro";
 import Header from "../../components/Header.astro";
 import { profileCredentials, siteIdentity } from "../../data/identity";
 import { timeline } from "../../data/timeline";
+import { projects, publications } from "../../data/works";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 
 const strengths = [
@@ -75,9 +76,69 @@ const credentials = profileCredentials;
 							</p>
 							<h3 class="mt-3 text-lg font-semibold text-navy-900 dark:text-navy-100">{item.title}</h3>
 							<p class="mt-2 text-sm text-navy-600 dark:text-navy-400">{item.detail}</p>
+							{item.sourceUrl && (
+								<a
+									href={item.sourceUrl}
+									target="_blank"
+									rel="noopener noreferrer"
+									aria-label={`${item.title}の出典`}
+									class="mt-3 inline-block text-xs text-navy-500 dark:text-navy-400 hover:text-accent transition-colors"
+								>
+									出典<span aria-hidden="true"> ↗</span>
+								</a>
+							)}
 						</div>
 					))}
 				</div>
+			</div>
+		</section>
+
+		<!-- 公開している OSS -->
+		<section class="py-20 px-6">
+			<div class="mx-auto max-w-5xl">
+				<h2 class="text-2xl font-bold text-navy-900 dark:text-navy-100 mb-10">公開している OSS</h2>
+				<div class="grid md:grid-cols-2 gap-6">
+					{projects.map((project) => (
+						<a
+							href={project.href}
+							target="_blank"
+							rel="noopener noreferrer"
+							class="block border border-navy-200 dark:border-navy-700 hover:border-accent rounded-xl p-6 transition-colors"
+						>
+							<p class="text-xs font-medium text-accent">
+								{project.status ? `${project.language} / ${project.status}` : project.language}
+							</p>
+							<h3 class="mt-2 text-base font-semibold text-navy-900 dark:text-navy-100">
+								{project.name}<span aria-hidden="true"> ↗</span>
+							</h3>
+							<p class="mt-2 text-sm text-navy-600 dark:text-navy-400">{project.oneLiner}</p>
+						</a>
+					))}
+				</div>
+			</div>
+		</section>
+
+		<!-- 執筆・メディア掲載 -->
+		<section class="py-20 px-6 bg-navy-50 dark:bg-navy-900">
+			<div class="mx-auto max-w-5xl">
+				<h2 class="text-2xl font-bold text-navy-900 dark:text-navy-100 mb-10">執筆・メディア掲載</h2>
+				<ul class="space-y-6">
+					{publications.map((item) => (
+						<li>
+							<p class="text-xs text-navy-500 dark:text-navy-400">
+								{item.date} / {item.kind} / {item.publisher}
+							</p>
+							<a
+								href={item.href}
+								target="_blank"
+								rel="noopener noreferrer"
+								class="mt-1 inline-block font-medium text-navy-800 dark:text-navy-200 hover:text-accent transition-colors"
+							>
+								{item.title}<span aria-hidden="true"> ↗</span>
+							</a>
+						</li>
+					))}
+				</ul>
 			</div>
 		</section>
 
