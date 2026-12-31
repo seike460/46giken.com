@@ -72,6 +72,7 @@ export const heroCredentials: Credential[] = [
 		detail: "実行委員長",
 		period: "2024",
 		badge: "Backlog World 2024 実行委員長",
+		sourceUrl: "https://weekly.ascii.jp/elem/000/004/257/4257520/",
 		icon: `<svg class="w-3.5 h-3.5 text-warm-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>`,
 	},
 	{
@@ -79,6 +80,7 @@ export const heroCredentials: Credential[] = [
 		detail: "実行委員長",
 		period: "2023",
 		badge: "PHPカンファレンス福岡 2023 実行委員長",
+		sourceUrl: "https://phpcon.fukuoka.jp/2023/",
 		icon: `<svg class="w-3.5 h-3.5 text-warm-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>`,
 	},
 ];
@@ -87,6 +89,7 @@ export const profileCredentials: Credential[] = [
 	{
 		title: "株式会社Fusic",
 		detail: "技術コミュニティ統括室長 / シニアエバンジェリスト / プリンシパルエンジニア",
+		sourceUrl: "https://fusic.co.jp/members/44",
 	},
 	{
 		title: "AWS Ambassador",
@@ -101,10 +104,34 @@ export const profileCredentials: Credential[] = [
 		sourceUrl: "https://aws.amazon.com/jp/blogs/psa/2026-japan-aws-top-engineers/",
 	},
 	{
+		title: "APJC Community Leaders Award 2026",
+		detail: "AWS re:Invent 2026 で「Think Big」を受賞",
+		period: "2026",
+		sourceUrl: "https://fusic.co.jp/doings/463",
+	},
+	{
 		title: "JAWS DAYS 2026",
 		detail: "実行委員長",
 		period: "2026",
 		sourceUrl: "https://jawsdays2026.jaws-ug.jp/about/",
+	},
+	{
+		title: "JAWS DAYS 2027",
+		detail: "実行委員会にアドバイザーとして参加",
+		period: "2027",
+		sourceUrl: "https://jawsdays2027.jaws-ug.jp/staff/committee",
+	},
+	{
+		title: "ServerlessDays Tokyo 2026",
+		detail: "運営（Organizer & Co-Chairs）",
+		period: "2026",
+		sourceUrl: "https://tokyo.serverlessdays.io/",
+	},
+	{
+		title: "フロントエンドカンファレンス福岡 2026",
+		detail: "運営委員会メンバー",
+		period: "2026",
+		sourceUrl: "https://frontend-conf.fukuoka.jp/",
 	},
 	{
 		title: "AWS Community Builder",
@@ -133,11 +160,13 @@ export const profileCredentials: Credential[] = [
 		title: "PHPカンファレンス福岡 2023",
 		detail: "実行委員長",
 		period: "2023",
+		sourceUrl: "https://phpcon.fukuoka.jp/2023/",
 	},
 	{
 		title: "Backlog World 2024",
 		detail: "実行委員長",
 		period: "2024",
+		sourceUrl: "https://weekly.ascii.jp/elem/000/004/257/4257520/",
 	},
 ];
 

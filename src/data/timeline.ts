@@ -67,7 +67,13 @@ export const timeline: TimelineEntry[] = [
 	{
 		year: "2026",
 		title: "技術コミュニティ統括室長に就任、海外カンファレンス登壇へ拡大",
-		body: "株式会社Fusic 技術コミュニティ統括室長 / シニアエバンジェリスト / プリンシパルエンジニアに就任。AWS Ambassador に選出され、AWS Summit Hong Kong 2026 など英語登壇を展開。",
+		body: "株式会社Fusic 技術コミュニティ統括室長 / シニアエバンジェリスト / プリンシパルエンジニアに就任。AWS Ambassador に選出され、AWS Summit Hong Kong 2026、AWS Community Day Singapore 2026、AWS Community Day Taiwan 2026 で英語登壇。",
+		showOnTop: true,
+	},
+	{
+		year: "2026",
+		title: "APJC Community Leaders Award 2026「Think Big」を受賞",
+		body: "12月の AWS re:Invent 2026 で受賞。同イベントでは NetApp ブースで英語登壇。",
 		showOnTop: true,
 	},
 ];
